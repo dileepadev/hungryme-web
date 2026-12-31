@@ -13,11 +13,21 @@ Changes are organized into the following categories:
 
 - Changes for the next release are available in development branches.
 
-## [v1.0.0] - December 31, 2026
+## [v1.0.0] - 2026-12-31
 
-- **Added:** First tagged release of HungryMe Website on GitHub. The project was first released on December 29, 2019.
-- **Changed:** Clean re-upload to new GitHub account for migration purposes.
-- **Fixed:** Minor compatibility fixes to ensure the project runs correctly in the current environment.
+### Added - v1.0.0
+
+- First tagged release of HungryMe Website on GitHub. The project was first released on December 29, 2019.
+- Pages for home, about, meals, gallery, locations and careers.
+- Cart, login and sign-up pages as sample interfaces.
+
+### Changed - v1.0.0
+
+- Clean re-upload to new GitHub account for migration purposes.
+
+### Fixed - v1.0.0
+
+- Minor compatibility fixes to ensure the project runs correctly in the current environment.
 
 <!-- e.g., -->
 <!-- Unreleased -->
